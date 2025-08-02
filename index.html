@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Blog Project</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h1>Chào mừng đến với Blog</h1>
+    <div id="auth">
+        <h2>Đăng ký</h2>
+        <input type="text" id="regUsername" placeholder="Tên đăng nhập">
+        <input type="password" id="regPassword" placeholder="Mật khẩu" pattern="(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{8,}" required>
+        <button onclick="register()">Đăng ký</button>
+
+        <h2>Đăng nhập</h2>
+        <input type="text" id="loginUsername" placeholder="Tên đăng nhập">
+        <input type="password" id="loginPassword" placeholder="Mật khẩu">
+        <button onclick="login()">Đăng nhập</button>
+    </div>
+
+    <div id="blog" style="display:none;">
+        <h2>Viết bài</h2>
+        <textarea id="postContent" placeholder="Nội dung bài viết"></textarea>
+        <button onclick="submitPost()">Đăng bài</button>
+
+        <h2>Bài viết</h2>
+        <div id="posts"></div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
